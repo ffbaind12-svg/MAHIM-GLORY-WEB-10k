@@ -1,0 +1,31 @@
+{
+  "1111111111": {
+    "initial_total_glory": null,
+    "initial_weekly_glory": 0,
+    "started_at": 1796342161.3675363,
+    "history": [
+      {
+        "t": 1796342161,
+        "time": "05:56",
+        "total_glory": 0,
+        "weekly_glory": 0,
+        "weekly_gained": 0,
+        "total_gained": 0
+      }
+    ],
+    "last_info": {
+      "clan_id": "1111111111",
+      "clan_name": "Guild 1111111111",
+      "captain_uid": 0,
+      "level": 1,
+      "capacity": 55,
+      "member_count": 0,
+      "slogan": "",
+      "region": "BD",
+      "honor_points": 0,
+      "total_glory": 0,
+      "weekly_glory": 0,
+      "next_reward_at": 0
+    }
+  }
+}

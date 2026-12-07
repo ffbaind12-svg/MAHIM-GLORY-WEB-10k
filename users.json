@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "password": "fdb420b73cbe242bfcf946b4a5e095d711c891ed78e12a724b9878166a4068c8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796342127.4073184
+  },
+  "mahim": {
+    "password": "d12129bc9a422c2f192a9a117321fa17e77ab2f78cfd5d1ce2e346021e8e0bc3",
+    "is_admin": false,
+    "credits": 9999995,
+    "guilds": [
+      {
+        "guild_id": "1111111111",
+        "clan_id": "1111111111",
+        "launch_id": "1111111111_1796342151875_1656",
+        "count": 4,
+        "region": "BD",
+        "at": 1796342151.875324
+      }
+    ],
+    "created": 1796342140.9945154
+  }
+}
